@@ -1,0 +1,999 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/tehran-metro-preferences.schema.json",
+  "title": "Synthetic Tehran Metro preference fixture",
+  "description": "Structural schema. Cross-reference, adjacency, profile coverage and weight-sum rules require semantic validation.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "metadata": {
+      "$ref": "#/$defs/metadata"
+    },
+    "time_buckets": {
+      "type": "object",
+      "properties": {
+        "MORNING_PEAK": {
+          "type": "object",
+          "properties": {
+            "start_inclusive": {
+              "type": "string",
+              "minLength": 1
+            },
+            "end_exclusive": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start_inclusive",
+            "end_exclusive"
+          ],
+          "additionalProperties": false
+        },
+        "MIDDAY": {
+          "type": "object",
+          "properties": {
+            "start_inclusive": {
+              "type": "string",
+              "minLength": 1
+            },
+            "end_exclusive": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start_inclusive",
+            "end_exclusive"
+          ],
+          "additionalProperties": false
+        },
+        "EVENING_PEAK": {
+          "type": "object",
+          "properties": {
+            "start_inclusive": {
+              "type": "string",
+              "minLength": 1
+            },
+            "end_exclusive": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start_inclusive",
+            "end_exclusive"
+          ],
+          "additionalProperties": false
+        },
+        "OFF_PEAK": {
+          "type": "object",
+          "properties": {
+            "start_inclusive": {
+              "type": "string",
+              "minLength": 1
+            },
+            "end_exclusive": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start_inclusive",
+            "end_exclusive"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "MORNING_PEAK",
+        "MIDDAY",
+        "EVENING_PEAK",
+        "OFF_PEAK"
+      ],
+      "additionalProperties": false
+    },
+    "cost_model": {
+      "$ref": "#/$defs/costModel"
+    },
+    "personas": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/persona"
+      },
+      "minItems": 3
+    },
+    "stations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/station"
+      },
+      "minItems": 20
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/line"
+      },
+      "minItems": 6
+    },
+    "ride_edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/edge"
+      },
+      "minItems": 1
+    },
+    "boarding_profiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/boarding"
+      },
+      "minItems": 1
+    },
+    "transfers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/transfer"
+      },
+      "minItems": 1
+    },
+    "test_queries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/query"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "metadata",
+    "time_buckets",
+    "cost_model",
+    "personas",
+    "stations",
+    "lines",
+    "ride_edges",
+    "boarding_profiles",
+    "transfers",
+    "test_queries"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "weights": {
+      "type": "object",
+      "properties": {
+        "travel_time_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "crowding_avoidance_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "seat_preference_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "transfer_comfort_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "stop_friction_weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "travel_time_weight",
+        "crowding_avoidance_weight",
+        "seat_preference_weight",
+        "transfer_comfort_weight",
+        "stop_friction_weight"
+      ],
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "SYNTHETIC_TEST_FIXTURE"
+        },
+        "timezone": {
+          "const": "Asia/Tehran"
+        },
+        "generated_on": {
+          "type": "string",
+          "minLength": 1
+        },
+        "numeric_data_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "topology_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "equipment_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bucket_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base_asset": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base_asset_attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "url",
+              "scope"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "kind",
+        "timezone",
+        "generated_on",
+        "numeric_data_status",
+        "topology_scope",
+        "equipment_status",
+        "bucket_policy",
+        "base_asset",
+        "base_asset_attribution",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "costModel": {
+      "type": "object",
+      "properties": {
+        "units": {
+          "const": "equivalent_seconds"
+        },
+        "initial_wait": {
+          "const": "HALF_HEADWAY"
+        },
+        "bucket_selection": {
+          "const": "FREEZE_AT_QUERY_DEPARTURE"
+        },
+        "outside_bucket_policy": {
+          "const": "REJECT"
+        },
+        "seat_penalty_scale_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "transfer_change_penalty_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "stairs_penalty_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "stop_event_penalty_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "dwell_accounting": {
+          "type": "string",
+          "minLength": 1
+        },
+        "seat_probability_semantics": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weight_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "all_zero_weights": {
+          "const": "REJECT"
+        },
+        "tie_break_order": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "max_transfers": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "feature_formulas": {
+          "type": "object",
+          "properties": {
+            "travel_time_sec": {
+              "type": "string",
+              "minLength": 1
+            },
+            "crowding_exposure_sec": {
+              "type": "string",
+              "minLength": 1
+            },
+            "seat_penalty_sec": {
+              "type": "string",
+              "minLength": 1
+            },
+            "transfer_discomfort_sec": {
+              "type": "string",
+              "minLength": 1
+            },
+            "stop_friction_sec": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "travel_time_sec",
+            "crowding_exposure_sec",
+            "seat_penalty_sec",
+            "transfer_discomfort_sec",
+            "stop_friction_sec"
+          ],
+          "additionalProperties": false
+        },
+        "weighted_cost_formula": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "units",
+        "initial_wait",
+        "bucket_selection",
+        "outside_bucket_policy",
+        "seat_penalty_scale_sec",
+        "transfer_change_penalty_sec",
+        "stairs_penalty_sec",
+        "stop_event_penalty_sec",
+        "dwell_accounting",
+        "seat_probability_semantics",
+        "weight_policy",
+        "all_zero_weights",
+        "tie_break_order",
+        "max_transfers",
+        "feature_formulas",
+        "weighted_cost_formula"
+      ],
+      "additionalProperties": false
+    },
+    "persona": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weights": {
+          "$ref": "#/$defs/weights"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "weights"
+      ],
+      "additionalProperties": false
+    },
+    "station": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "time_profiles": {
+          "type": "object",
+          "properties": {
+            "MORNING_PEAK": {
+              "type": "object",
+              "properties": {
+                "crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "dwell_time_sec": {
+                  "type": "integer",
+                  "minimum": 15,
+                  "maximum": 60
+                }
+              },
+              "required": [
+                "crowding_level",
+                "dwell_time_sec"
+              ],
+              "additionalProperties": false
+            },
+            "MIDDAY": {
+              "type": "object",
+              "properties": {
+                "crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "dwell_time_sec": {
+                  "type": "integer",
+                  "minimum": 15,
+                  "maximum": 60
+                }
+              },
+              "required": [
+                "crowding_level",
+                "dwell_time_sec"
+              ],
+              "additionalProperties": false
+            },
+            "EVENING_PEAK": {
+              "type": "object",
+              "properties": {
+                "crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "dwell_time_sec": {
+                  "type": "integer",
+                  "minimum": 15,
+                  "maximum": 60
+                }
+              },
+              "required": [
+                "crowding_level",
+                "dwell_time_sec"
+              ],
+              "additionalProperties": false
+            },
+            "OFF_PEAK": {
+              "type": "object",
+              "properties": {
+                "crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "dwell_time_sec": {
+                  "type": "integer",
+                  "minimum": 15,
+                  "maximum": 60
+                }
+              },
+              "required": [
+                "crowding_level",
+                "dwell_time_sec"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "MORNING_PEAK",
+            "MIDDAY",
+            "EVENING_PEAK",
+            "OFF_PEAK"
+          ],
+          "additionalProperties": false
+        },
+        "nameEn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nameFa": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "nameEn",
+        "nameFa",
+        "line_ids",
+        "time_profiles"
+      ],
+      "additionalProperties": false
+    },
+    "direction": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "order": {
+          "enum": [
+            "FORWARD",
+            "REVERSE"
+          ]
+        },
+        "modeled_boundary_station_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "boundary_is_actual_terminal": {
+          "type": "boolean"
+        },
+        "towardsNameEn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "towardsNameFa": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "order",
+        "towardsNameEn",
+        "modeled_boundary_station_id",
+        "boundary_is_actual_terminal",
+        "towardsNameFa"
+      ],
+      "additionalProperties": false
+    },
+    "line": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "enum": [
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L6",
+            "L7"
+          ]
+        },
+        "coverage": {
+          "enum": [
+            "MAINLINE_PATTERN",
+            "CENTRAL_SEGMENT"
+          ]
+        },
+        "station_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2
+        },
+        "directions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/direction"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "headway_sec": {
+          "type": "object",
+          "properties": {
+            "MORNING_PEAK": {
+              "type": "integer",
+              "minimum": 60
+            },
+            "MIDDAY": {
+              "type": "integer",
+              "minimum": 60
+            },
+            "EVENING_PEAK": {
+              "type": "integer",
+              "minimum": 60
+            },
+            "OFF_PEAK": {
+              "type": "integer",
+              "minimum": 60
+            }
+          },
+          "required": [
+            "MORNING_PEAK",
+            "MIDDAY",
+            "EVENING_PEAK",
+            "OFF_PEAK"
+          ],
+          "additionalProperties": false
+        },
+        "nameEn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nameFa": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "nameEn",
+        "coverage",
+        "station_ids",
+        "directions",
+        "headway_sec",
+        "nameFa"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "direction_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_station_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_station_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "time_profiles": {
+          "type": "object",
+          "properties": {
+            "MORNING_PEAK": {
+              "type": "object",
+              "properties": {
+                "run_time_sec": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "train_crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "run_time_sec",
+                "train_crowding_level"
+              ],
+              "additionalProperties": false
+            },
+            "MIDDAY": {
+              "type": "object",
+              "properties": {
+                "run_time_sec": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "train_crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "run_time_sec",
+                "train_crowding_level"
+              ],
+              "additionalProperties": false
+            },
+            "EVENING_PEAK": {
+              "type": "object",
+              "properties": {
+                "run_time_sec": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "train_crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "run_time_sec",
+                "train_crowding_level"
+              ],
+              "additionalProperties": false
+            },
+            "OFF_PEAK": {
+              "type": "object",
+              "properties": {
+                "run_time_sec": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "train_crowding_level": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "run_time_sec",
+                "train_crowding_level"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "MORNING_PEAK",
+            "MIDDAY",
+            "EVENING_PEAK",
+            "OFF_PEAK"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "line_id",
+        "direction_id",
+        "from_station_id",
+        "to_station_id",
+        "time_profiles"
+      ],
+      "additionalProperties": false
+    },
+    "boarding": {
+      "type": "object",
+      "properties": {
+        "station_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "direction_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "time_profiles": {
+          "type": "object",
+          "properties": {
+            "MORNING_PEAK": {
+              "type": "object",
+              "properties": {
+                "seat_probability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "seat_probability"
+              ],
+              "additionalProperties": false
+            },
+            "MIDDAY": {
+              "type": "object",
+              "properties": {
+                "seat_probability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "seat_probability"
+              ],
+              "additionalProperties": false
+            },
+            "EVENING_PEAK": {
+              "type": "object",
+              "properties": {
+                "seat_probability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "seat_probability"
+              ],
+              "additionalProperties": false
+            },
+            "OFF_PEAK": {
+              "type": "object",
+              "properties": {
+                "seat_probability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [
+                "seat_probability"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "MORNING_PEAK",
+            "MIDDAY",
+            "EVENING_PEAK",
+            "OFF_PEAK"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "station_id",
+        "line_id",
+        "direction_id",
+        "time_profiles"
+      ],
+      "additionalProperties": false
+    },
+    "transfer": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "station_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_line_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_line_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bidirectional": {
+          "const": true
+        },
+        "walking_time_sec": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "has_escalator_or_elevator": {
+          "type": "boolean"
+        },
+        "transfer_crowding_multiplier": {
+          "type": "object",
+          "properties": {
+            "MORNING_PEAK": {
+              "type": "number",
+              "minimum": 1
+            },
+            "MIDDAY": {
+              "type": "number",
+              "minimum": 1
+            },
+            "EVENING_PEAK": {
+              "type": "number",
+              "minimum": 1
+            },
+            "OFF_PEAK": {
+              "type": "number",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "MORNING_PEAK",
+            "MIDDAY",
+            "EVENING_PEAK",
+            "OFF_PEAK"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "station_id",
+        "from_line_id",
+        "to_line_id",
+        "bidirectional",
+        "walking_time_sec",
+        "has_escalator_or_elevator",
+        "transfer_crowding_multiplier"
+      ],
+      "additionalProperties": false
+    },
+    "query": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_station_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_station_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "departure_local": {
+          "type": "string",
+          "minLength": 1
+        },
+        "time_bucket": {
+          "enum": [
+            "MORNING_PEAK",
+            "MIDDAY",
+            "EVENING_PEAK",
+            "OFF_PEAK"
+          ]
+        },
+        "persona_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "from_station_id",
+        "to_station_id",
+        "departure_local",
+        "time_bucket",
+        "persona_ids",
+        "purpose"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

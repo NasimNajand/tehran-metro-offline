@@ -1,0 +1,947 @@
+{
+ "schemaVersion": 1,
+ "attribution": "© OpenStreetMap contributors, ODbL",
+ "source": {
+  "overpass": "https://overpass-api.de/api/interpreter",
+  "lineRelations": {
+   "1": 19967673,
+   "2": 2431321,
+   "3": 5366249,
+   "4": 443307,
+   "5": 443301,
+   "6": 5697303,
+   "7": 7429356
+  },
+  "estimateFormula": "rideSeconds = round(haversine_m / 11 m/s + 30 s dwell)"
+ },
+ "stations": [
+  {
+   "id": "sa7683369",
+   "nameFa": "تجریش",
+   "nameEn": "Tajrish",
+   "lat": 35.804638,
+   "lon": 51.4336485
+  },
+  {
+   "id": "sa7685428",
+   "nameFa": "قیطریه",
+   "nameEn": "Gheytariyeh",
+   "lat": 35.7934903,
+   "lon": 51.4347772
+  },
+  {
+   "id": "sa7685443",
+   "nameFa": "شهید صدر",
+   "nameEn": "Shahid Sadr",
+   "lat": 35.7850945,
+   "lon": 51.4359918
+  },
+  {
+   "id": "sa7685407",
+   "nameFa": "قلهک",
+   "nameEn": "Gholhak",
+   "lat": 35.7728682,
+   "lon": 51.4380719
+  },
+  {
+   "id": "sa7685422",
+   "nameFa": "دکتر شریعتی",
+   "nameEn": "Doctor Shari'ati",
+   "lat": 35.7630499,
+   "lon": 51.4438944
+  },
+  {
+   "id": "sa7685417",
+   "nameFa": "میرداماد",
+   "nameEn": "Mirdamad",
+   "lat": 35.7601274,
+   "lon": 51.4339607
+  },
+  {
+   "id": "sa7685418",
+   "nameFa": "شهید حقانی",
+   "nameEn": "Shahid Haghani",
+   "lat": 35.7567416,
+   "lon": 51.4260776
+  },
+  {
+   "id": "sa7685447",
+   "nameFa": "شهید همت",
+   "nameEn": "Shahid Hemmat",
+   "lat": 35.7489369,
+   "lon": 51.4262773
+  },
+  {
+   "id": "sa7685410",
+   "nameFa": "مصلی امام خمینی(ره)",
+   "nameEn": "Mosalla-ye Emam Khomeini metro station",
+   "lat": 35.7406906,
+   "lon": 51.4275807
+  },
+  {
+   "id": "sa7679920",
+   "nameFa": "شهید بهشتی",
+   "nameEn": "Shahid Beheshti",
+   "lat": 35.7303063,
+   "lon": 51.4270553
+  },
+  {
+   "id": "sa7685453",
+   "nameFa": "شهید مفتح",
+   "nameEn": "Shahid Mofatteh",
+   "lat": 35.7244104,
+   "lon": 51.4277687
+  },
+  {
+   "id": "sa11561233",
+   "nameFa": "شهدای هفتم تیر",
+   "nameEn": "Shohada-ye Haftom-e Tir",
+   "lat": 35.7153961,
+   "lon": 51.426047
+  },
+  {
+   "id": "sa7685409",
+   "nameFa": "آیت‌الله طالقانی",
+   "nameEn": "Ayatollah Taleghani",
+   "lat": 35.7071117,
+   "lon": 51.4255402
+  },
+  {
+   "id": "sa7679928",
+   "nameFa": "دروازه دولت",
+   "nameEn": "Darvazeh Dowlat",
+   "lat": 35.7016225,
+   "lon": 51.4260429
+  },
+  {
+   "id": "sa7685452",
+   "nameFa": "سعدی",
+   "nameEn": "Sa'di",
+   "lat": 35.6933307,
+   "lon": 51.4245383
+  },
+  {
+   "id": "sa7677588",
+   "nameFa": "امام خمینی(ره)",
+   "nameEn": "Emam Khomeini",
+   "lat": 35.6858877,
+   "lon": 51.4206695
+  },
+  {
+   "id": "sa7683377",
+   "nameFa": "پانزده خرداد",
+   "nameEn": "Panzdah-e Khordad",
+   "lat": 35.6782754,
+   "lon": 51.4172694
+  },
+  {
+   "id": "sa7645336",
+   "nameFa": "خیام",
+   "nameEn": "Khayyam",
+   "lat": 35.6731431,
+   "lon": 51.4165574
+  },
+  {
+   "id": "sa7680023",
+   "nameFa": "میدان محمدیه",
+   "nameEn": "Meydan-e Mohammadiyeh metro station",
+   "lat": 35.6678087,
+   "lon": 51.415782
+  },
+  {
+   "id": "sa7683370",
+   "nameFa": "شوش",
+   "nameEn": "Shoush",
+   "lat": 35.6573536,
+   "lon": 51.4142138
+  },
+  {
+   "id": "sa7685442",
+   "nameFa": "پایانه جنوب",
+   "nameEn": "Payaneh Jonoub",
+   "lat": 35.6508513,
+   "lon": 51.4162591
+  },
+  {
+   "id": "sa7683375",
+   "nameFa": "شهید بخارایی",
+   "nameEn": "Shahid Bokharaei",
+   "lat": 35.6407131,
+   "lon": 51.4147551
+  },
+  {
+   "id": "sa7673382",
+   "nameFa": "علی آباد",
+   "nameEn": "Ali Abad",
+   "lat": 35.629603,
+   "lon": 51.4156928
+  },
+  {
+   "id": "sa7685445",
+   "nameFa": "جوانمرد قصاب",
+   "nameEn": "Javanmard-e Ghassab",
+   "lat": 35.6100211,
+   "lon": 51.4194518
+  },
+  {
+   "id": "sa7682921",
+   "nameFa": "شهرری",
+   "nameEn": "Shahr-e Rey",
+   "lat": 35.5945669,
+   "lon": 51.4223459
+  },
+  {
+   "id": "sa7685458",
+   "nameFa": "پالایشگاه",
+   "nameEn": "Palayeshgah",
+   "lat": 35.5599465,
+   "lon": 51.3993412
+  },
+  {
+   "id": "sa7645340",
+   "nameFa": "شاهد - باقرشهر",
+   "nameEn": "Shahed - Bagher Shahr",
+   "lat": 35.5473928,
+   "lon": 51.3827174
+  },
+  {
+   "id": "sa7645338",
+   "nameFa": "حرم مطهر امام خمینی(ره)",
+   "nameEn": "Haram-e Motahar-e Imam Khomeini",
+   "lat": 35.5450963,
+   "lon": 51.3730092
+  },
+  {
+   "id": "sa7645337",
+   "nameFa": "کهریزک",
+   "nameEn": "Kahrizak",
+   "lat": 35.5217139,
+   "lon": 51.369143
+  },
+  {
+   "id": "sa7643579",
+   "nameFa": "صادقیه",
+   "nameEn": "Sadeghiyeh",
+   "lat": 35.7177807,
+   "lon": 51.3311732
+  },
+  {
+   "id": "sa7664376",
+   "nameFa": "طرشت",
+   "nameEn": "Tarasht",
+   "lat": 35.7160813,
+   "lon": 51.343575
+  },
+  {
+   "id": "sa7682848",
+   "nameFa": "دانشگاه شریف",
+   "nameEn": "Daneshgah-e Sharif",
+   "lat": 35.7057728,
+   "lon": 51.3541752
+  },
+  {
+   "id": "sa7673509",
+   "nameFa": "شادمان",
+   "nameEn": "Shademan",
+   "lat": 35.7004203,
+   "lon": 51.3646981
+  },
+  {
+   "id": "sa7649029",
+   "nameFa": "شهید نواب صفوی",
+   "nameEn": "Shahid Navvab-e Safavi metro station",
+   "lat": 35.6948792,
+   "lon": 51.3787887
+  },
+  {
+   "id": "sa7685405",
+   "nameFa": "میدان حر",
+   "nameEn": "Meydan-e Horr",
+   "lat": 35.6908759,
+   "lon": 51.3883603
+  },
+  {
+   "id": "sa7673508",
+   "nameFa": "دانشگاه امام علی(ع)",
+   "nameEn": "Daneshgah-e Emam Ali",
+   "lat": 35.6874074,
+   "lon": 51.3990742
+  },
+  {
+   "id": "sa7685413",
+   "nameFa": "حسن‌آباد",
+   "nameEn": "Hassan Abad",
+   "lat": 35.6861227,
+   "lon": 51.4101573
+  },
+  {
+   "id": "sa7685454",
+   "nameFa": "ملت",
+   "nameEn": "Mellat",
+   "lat": 35.6883561,
+   "lon": 51.426721
+  },
+  {
+   "id": "sa7685406",
+   "nameFa": "بهارستان",
+   "nameEn": "Baharestan",
+   "lat": 35.6923351,
+   "lon": 51.4331713
+  },
+  {
+   "id": "sa7680016",
+   "nameFa": "دروازه شمیران",
+   "nameEn": "Darvazeh Shemiran",
+   "lat": 35.6990034,
+   "lon": 51.4372943
+  },
+  {
+   "id": "sa20039846",
+   "nameFa": "امام حسین(ع)",
+   "nameEn": "Emam Hossein",
+   "lat": 35.7023939,
+   "lon": 51.4457615
+  },
+  {
+   "id": "sa7685411",
+   "nameFa": "شهید مدنی",
+   "nameEn": "Shahid Madani",
+   "lat": 35.7090585,
+   "lon": 51.4529655
+  },
+  {
+   "id": "sa7685420",
+   "nameFa": "سبلان",
+   "nameEn": "Sabalan",
+   "lat": 35.7183562,
+   "lon": 51.4644303
+  },
+  {
+   "id": "sa7685438",
+   "nameFa": "فدک",
+   "nameEn": "Fadak",
+   "lat": 35.72658,
+   "lon": 51.4756588
+  },
+  {
+   "id": "sa7685439",
+   "nameFa": "جانبازان",
+   "nameEn": "Janbazan",
+   "lat": 35.733237,
+   "lon": 51.4841242
+  },
+  {
+   "id": "sa7685425",
+   "nameFa": "سرسبز",
+   "nameEn": "Sarsabz",
+   "lat": 35.7357324,
+   "lon": 51.4947992
+  },
+  {
+   "id": "sa7685455",
+   "nameFa": "دانشگاه علم و صنعت",
+   "nameEn": "Daneshgah-e Elm-o San'at",
+   "lat": 35.7344204,
+   "lon": 51.5049701
+  },
+  {
+   "id": "sa7645624",
+   "nameFa": "شهیدان باقری",
+   "nameEn": "Shahidan-e Bagheri",
+   "lat": 35.7328604,
+   "lon": 51.5168362
+  },
+  {
+   "id": "sa7645626",
+   "nameFa": "تهرانپارس",
+   "nameEn": "Tehranpars",
+   "lat": 35.730893,
+   "lon": 51.5318406
+  },
+  {
+   "id": "sa7645625",
+   "nameFa": "فرهنگسرا",
+   "nameEn": "Farhangsara",
+   "lat": 35.7298161,
+   "lon": 51.5470271
+  },
+  {
+   "id": "sa7645623",
+   "nameFa": "قائم",
+   "nameEn": "Ghaem",
+   "lat": 35.7992391,
+   "lon": 51.5209106
+  },
+  {
+   "id": "sa7645622",
+   "nameFa": "شهید محلاتی",
+   "nameEn": "Shahid Mahallati",
+   "lat": 35.7974624,
+   "lon": 51.5084383
+  },
+  {
+   "id": "sa12721904",
+   "nameFa": "اقدسیه",
+   "nameEn": "Aghdasiyeh",
+   "lat": 35.8006991,
+   "lon": 51.4846199
+  },
+  {
+   "id": "sa7685401",
+   "nameFa": "نوبنیاد",
+   "nameEn": "Nobonyad",
+   "lat": 35.7903188,
+   "lon": 51.479379
+  },
+  {
+   "id": "sa9874847",
+   "nameFa": "حسین آباد",
+   "nameEn": "Hossein Abad",
+   "lat": 35.7789408,
+   "lon": 51.4786726
+  },
+  {
+   "id": "sa7685399",
+   "nameFa": "میدان هروی",
+   "nameEn": "Meydan-e Heravi",
+   "lat": 35.7720416,
+   "lon": 51.4731866
+  },
+  {
+   "id": "sa7685400",
+   "nameFa": "شهید زین الدین",
+   "nameEn": "Shahid Zeyn-e-ddin",
+   "lat": 35.7605766,
+   "lon": 51.4658777
+  },
+  {
+   "id": "sa7685404",
+   "nameFa": "خواجه عبدالله انصاری",
+   "nameEn": "Khajeh Abdollah-e Ansari",
+   "lat": 35.7434577,
+   "lon": 51.4621422
+  },
+  {
+   "id": "sa7685403",
+   "nameFa": "شهید صیاد شیرازی",
+   "nameEn": "Shahid Sayyad-e Shirazi",
+   "lat": 35.7355601,
+   "lon": 51.4583975
+  },
+  {
+   "id": "sa7685457",
+   "nameFa": "شهید قدوسی",
+   "nameEn": "Shahid Ghodousi",
+   "lat": 35.7313051,
+   "lon": 51.4447367
+  },
+  {
+   "id": "sa7685402",
+   "nameFa": "سهروردی",
+   "nameEn": "Sohrevardi",
+   "lat": 35.7311282,
+   "lon": 51.4367691
+  },
+  {
+   "id": "sa7685429",
+   "nameFa": "میرزای شیرازی",
+   "nameEn": "Mirza-ye Shirazi",
+   "lat": 35.7281781,
+   "lon": 51.4169344
+  },
+  {
+   "id": "sa7685398",
+   "nameFa": "میدان جهاد",
+   "nameEn": "Meydan-e Jahad",
+   "lat": 35.7205082,
+   "lon": 51.4084156
+  },
+  {
+   "id": "sa12818896",
+   "nameFa": "میدان حضرت ولی عصر(عج)",
+   "nameEn": "Meydan-e Hazrat-e Vali-e Asr",
+   "lat": 35.7115271,
+   "lon": 51.4070196
+  },
+  {
+   "id": "sa7645440",
+   "nameFa": "تئاتر شهر",
+   "nameEn": "Teatr-e Shahr",
+   "lat": 35.7012695,
+   "lon": 51.4052995
+  },
+  {
+   "id": "sa9588054",
+   "nameFa": "منیریه",
+   "nameEn": "Moniriyeh",
+   "lat": 35.6811307,
+   "lon": 51.401641
+  },
+  {
+   "id": "sa7685416",
+   "nameFa": "مهدیه",
+   "nameEn": "Mahdiyeh Metro Station",
+   "lat": 35.6671096,
+   "lon": 51.3993309
+  },
+  {
+   "id": "sa7685426",
+   "nameFa": "راه آهن",
+   "nameEn": "Rahahan",
+   "lat": 35.6595076,
+   "lon": 51.3977226
+  },
+  {
+   "id": "sa7685412",
+   "nameFa": "جوادیه",
+   "nameEn": "Javadiyeh",
+   "lat": 35.6593516,
+   "lon": 51.387791
+  },
+  {
+   "id": "sa7682919",
+   "nameFa": "زمزم",
+   "nameEn": "Zamzam",
+   "lat": 35.6525617,
+   "lon": 51.3735926
+  },
+  {
+   "id": "sa7683322",
+   "nameFa": "شهرک شریعتی",
+   "nameEn": "Shahrak-e Shariati",
+   "lat": 35.6442232,
+   "lon": 51.3685225
+  },
+  {
+   "id": "sa7649047",
+   "nameFa": "عبدل آباد",
+   "nameEn": "Abdol Abad",
+   "lat": 35.6383716,
+   "lon": 51.3599477
+  },
+  {
+   "id": "sa7649048",
+   "nameFa": "نعمت آباد",
+   "nameEn": "Ne'mat Abad",
+   "lat": 35.6337606,
+   "lon": 51.3472831
+  },
+  {
+   "id": "sa7649049",
+   "nameFa": "آزادگان",
+   "nameEn": "Azadegan",
+   "lat": 35.6274192,
+   "lon": 51.3350953
+  },
+  {
+   "id": "sa15796007",
+   "nameFa": "علامه جعفری",
+   "nameEn": "Allameh Ja'fari",
+   "lat": 35.7316241,
+   "lon": 51.307472
+  },
+  {
+   "id": "sa7643577",
+   "nameFa": "ارم سبز",
+   "nameEn": "Eram-e Sabz",
+   "lat": 35.7188979,
+   "lon": 51.3055167
+  },
+  {
+   "id": "sa7682785",
+   "nameFa": "شهرک اکباتان",
+   "nameEn": "Sharak-e Ekbatan Metro Station",
+   "lat": 35.7055139,
+   "lon": 51.3076362
+  },
+  {
+   "id": "sa7673389",
+   "nameFa": "بیمه",
+   "nameEn": "Bimeh",
+   "lat": 35.6995402,
+   "lon": 51.3221163
+  },
+  {
+   "id": "sa7677559",
+   "nameFa": "میدان آزادی",
+   "nameEn": "Meydan-e Azadi",
+   "lat": 35.69975,
+   "lon": 51.3325863
+  },
+  {
+   "id": "sa7685450",
+   "nameFa": "استاد معین",
+   "nameEn": "Ostad Moein",
+   "lat": 35.7001565,
+   "lon": 51.3447089
+  },
+  {
+   "id": "sa7685440",
+   "nameFa": "دکتر حبیب اله",
+   "nameEn": "Doctor Habib-o-llah",
+   "lat": 35.7002963,
+   "lon": 51.3560391
+  },
+  {
+   "id": "sa7649028",
+   "nameFa": "توحید",
+   "nameEn": "Towhid",
+   "lat": 35.7006696,
+   "lon": 51.378258
+  },
+  {
+   "id": "sa7645439",
+   "nameFa": "میدان انقلاب اسلامی",
+   "nameEn": "Meydan-e Enghelab-e Eslami",
+   "lat": 35.7009387,
+   "lon": 51.39194
+  },
+  {
+   "id": "sa7685444",
+   "nameFa": "فردوسی",
+   "nameEn": "Ferdowsi",
+   "lat": 35.701545,
+   "lon": 51.419122
+  },
+  {
+   "id": "sa9468297",
+   "nameFa": "میدان شهدا",
+   "nameEn": "Meydan-e Shohada metro station",
+   "lat": 35.6900693,
+   "lon": 51.4473913
+  },
+  {
+   "id": "sa7685427",
+   "nameFa": "ابن سینا",
+   "nameEn": "Ebn-e Sina metro station",
+   "lat": 35.6904567,
+   "lon": 51.4568004
+  },
+  {
+   "id": "sa7685433",
+   "nameFa": "پیروزی",
+   "nameEn": "Pirouzi metro station",
+   "lat": 35.690986,
+   "lon": 51.467861
+  },
+  {
+   "id": "sa7645438",
+   "nameFa": "ایستگاه مترو نبرد",
+   "nameEn": "Nabard metro station",
+   "lat": 35.6915682,
+   "lon": 51.4773477
+  },
+  {
+   "id": "sa7645442",
+   "nameFa": "ایستگاه مترو نیرو هوایی",
+   "nameEn": "Nirou Havayi metro station",
+   "lat": 35.6927945,
+   "lon": 51.4880742
+  },
+  {
+   "id": "sa7645443",
+   "nameFa": "ایستگاه مترو شهید کلاهدوز",
+   "nameEn": "Shahid Kolahdouz metro station",
+   "lat": 35.6985354,
+   "lon": 51.4997731
+  }
+ ],
+ "routes": [
+  {
+   "id": "1-19967673",
+   "lineId": "1",
+   "colour": "#FF0F04",
+   "stationIds": [
+    "sa7683369",
+    "sa7685428",
+    "sa7685443",
+    "sa7685407",
+    "sa7685422",
+    "sa7685417",
+    "sa7685418",
+    "sa7685447",
+    "sa7685410",
+    "sa7679920",
+    "sa7685453",
+    "sa11561233",
+    "sa7685409",
+    "sa7679928",
+    "sa7685452",
+    "sa7677588",
+    "sa7683377",
+    "sa7645336",
+    "sa7680023",
+    "sa7683370",
+    "sa7685442",
+    "sa7683375",
+    "sa7673382",
+    "sa7685445",
+    "sa7682921",
+    "sa7685458",
+    "sa7645340",
+    "sa7645338",
+    "sa7645337"
+   ],
+   "osmRelationId": 19967673,
+   "osmDirectionsMerged": [
+    19967673
+   ],
+   "headwaySeconds": 360,
+   "headwayEstimated": true,
+   "rideSeconds": [
+    143,
+    115,
+    155,
+    140,
+    117,
+    103,
+    109,
+    114,
+    135,
+    90,
+    122,
+    114,
+    86,
+    115,
+    112,
+    112,
+    82,
+    84,
+    136,
+    98,
+    133,
+    143,
+    230,
+    188,
+    428,
+    217,
+    113,
+    268
+   ],
+   "estimated": true
+  },
+  {
+   "id": "2-2431321",
+   "lineId": "2",
+   "colour": "#003380",
+   "stationIds": [
+    "sa7643579",
+    "sa7664376",
+    "sa7682848",
+    "sa7673509",
+    "sa7649029",
+    "sa7685405",
+    "sa7673508",
+    "sa7685413",
+    "sa7677588",
+    "sa7685454",
+    "sa7685406",
+    "sa7680016",
+    "sa20039846",
+    "sa7685411",
+    "sa7685420",
+    "sa7685438",
+    "sa7685439",
+    "sa7685425",
+    "sa7685455",
+    "sa7645624",
+    "sa7645626",
+    "sa7645625"
+   ],
+   "osmRelationId": 2431321,
+   "osmDirectionsMerged": [
+    2431321
+   ],
+   "headwaySeconds": 360,
+   "headwayEstimated": true,
+   "rideSeconds": [
+    133,
+    166,
+    132,
+    159,
+    118,
+    125,
+    122,
+    116,
+    86,
+    97,
+    105,
+    107,
+    120,
+    163,
+    154,
+    127,
+    121,
+    115,
+    129,
+    155,
+    155
+   ],
+   "estimated": true
+  },
+  {
+   "id": "3-5366249",
+   "lineId": "3",
+   "colour": "#00aad4",
+   "stationIds": [
+    "sa7645623",
+    "sa7645622",
+    "sa12721904",
+    "sa7685401",
+    "sa9874847",
+    "sa7685399",
+    "sa7685400",
+    "sa7685404",
+    "sa7685403",
+    "sa7685457",
+    "sa7685402",
+    "sa7679920",
+    "sa7685429",
+    "sa7685398",
+    "sa12818896",
+    "sa7645440",
+    "sa9588054",
+    "sa7685416",
+    "sa7685426",
+    "sa7685412",
+    "sa7682919",
+    "sa7683322",
+    "sa7649047",
+    "sa7649048",
+    "sa7649049"
+   ],
+   "osmRelationId": 5366249,
+   "osmDirectionsMerged": [
+    5366249
+   ],
+   "headwaySeconds": 360,
+   "headwayEstimated": true,
+   "rideSeconds": [
+    134,
+    228,
+    143,
+    145,
+    113,
+    160,
+    206,
+    116,
+    150,
+    95,
+    110,
+    116,
+    134,
+    122,
+    135,
+    236,
+    173,
+    108,
+    112,
+    165,
+    124,
+    122,
+    144,
+    149
+   ],
+   "estimated": true
+  },
+  {
+   "id": "4-443307",
+   "lineId": "4",
+   "colour": "yellow",
+   "stationIds": [
+    "sa15796007",
+    "sa7643577",
+    "sa7682785",
+    "sa7673389",
+    "sa7677559",
+    "sa7685450",
+    "sa7685440",
+    "sa7673509",
+    "sa7649028",
+    "sa7645439",
+    "sa7645440",
+    "sa7685444",
+    "sa7679928",
+    "sa7680016",
+    "sa9468297",
+    "sa7685427",
+    "sa7685433",
+    "sa7645438",
+    "sa7645442",
+    "sa7645443"
+   ],
+   "osmRelationId": 443307,
+   "osmDirectionsMerged": [
+    443307
+   ],
+   "headwaySeconds": 360,
+   "headwayEstimated": true,
+   "rideSeconds": [
+    160,
+    166,
+    163,
+    116,
+    130,
+    123,
+    101,
+    141,
+    142,
+    140,
+    144,
+    87,
+    126,
+    153,
+    107,
+    121,
+    108,
+    119,
+    142
+   ],
+   "estimated": true
+  }
+ ],
+ "transfers": [
+  {
+   "stationId": "sa7679920",
+   "fromLineId": "1",
+   "toLineId": "3",
+   "walkSeconds": 180,
+   "estimated": true
+  },
+  {
+   "stationId": "sa7679928",
+   "fromLineId": "1",
+   "toLineId": "4",
+   "walkSeconds": 180,
+   "estimated": true
+  },
+  {
+   "stationId": "sa7677588",
+   "fromLineId": "1",
+   "toLineId": "2",
+   "walkSeconds": 180,
+   "estimated": true
+  },
+  {
+   "stationId": "sa7673509",
+   "fromLineId": "2",
+   "toLineId": "4",
+   "walkSeconds": 180,
+   "estimated": true
+  },
+  {
+   "stationId": "sa7680016",
+   "fromLineId": "2",
+   "toLineId": "4",
+   "walkSeconds": 180,
+   "estimated": true
+  },
+  {
+   "stationId": "sa7645440",
+   "fromLineId": "3",
+   "toLineId": "4",
+   "walkSeconds": 180,
+   "estimated": true
+  }
+ ]
+}

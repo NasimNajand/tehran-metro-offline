@@ -1,0 +1,28 @@
+{
+  "_doc": {
+    "purpose": "Manual corrections merged ON TOP of what the OSM pipeline produced. Every key is optional; empty = no effect. Values given here are marked estimated=false (they are human-supplied). Station ids are printed in the validation report (sa<relationId> for OSM stop_areas, n_<normalised name> otherwise).",
+    "defaults": "headwaySeconds / walkSeconds used when nothing more specific is given; speedMetersPerSecond + dwellSeconds form the rideSeconds estimate: round(haversine / speed + dwell) per hop.",
+    "headwaySecondsByLine": "{\"<lineId>\": seconds}. lineId is \"1\"..\"7\".",
+    "lineColours": "{\"<lineId>\": \"#RRGGBB\"} used only if OSM has no colour tag for the line (or to force one).",
+    "walkSecondsByTransfer": "[{\"stationId\": \"...\", \"fromLineId\": \"1\", \"toLineId\": \"4\", \"walkSeconds\": 240}] direction-less; replaces the default walkSeconds for that pair at that station.",
+    "stationFixes": "{\"<stationId>\": {\"nameFa\": \"...\", \"nameEn\": \"...\", \"lat\": 0.0, \"lon\": 0.0}} any subset of fields.",
+    "mergeStations": "[{\"keep\": \"<stationId>\", \"drop\": \"<stationId>\"}] fuse two stations the pipeline kept apart (all routes and transfers are rewritten).",
+    "removeStations": "[\"<stationId>\"] drop a station from every route (neighbours become adjacent; ride times are re-estimated).",
+    "addStations": "[{\"id\": \"...\", \"nameFa\": \"...\", \"nameEn\": \"...\", \"lat\": 0.0, \"lon\": 0.0, \"lineId\": \"1\", \"insertAfterStationId\": \"<stationId or null for start of route>\"}] inserted into every pattern of that line containing insertAfterStationId.",
+    "stripNamePrefixes": "[\"...\"] prefixes removed from names ONLY when building the matching key used to merge same-named stops across lines (display names are untouched)."
+  },
+  "defaults": {
+    "headwaySeconds": 360,
+    "walkSeconds": 180,
+    "speedMetersPerSecond": 11,
+    "dwellSeconds": 30
+  },
+  "headwaySecondsByLine": {},
+  "lineColours": {},
+  "walkSecondsByTransfer": [],
+  "stationFixes": {},
+  "mergeStations": [],
+  "removeStations": [],
+  "addStations": [],
+  "stripNamePrefixes": []
+}
